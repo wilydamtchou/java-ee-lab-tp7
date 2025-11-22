@@ -1,0 +1,7 @@
+controllers\TransactionsbancaireMB.class
+controllers\SessionMB.class
+controllers\UtilisateurMB.class
+controllers\ClientMB.class
+controllers\UserLogMB.class
+controllers\ComptebancaireMB.class
+utils\Routine.class
